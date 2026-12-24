@@ -1,10 +1,18 @@
 {
   "schema_version": "0.1.0",
   "repo": "weeeeeeezywu/the-first-place",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "token_budget_hint": 1500,
   "note": "Navigation aid, not a complete project history. Token budget is advisory; no tokenizer is used by the validator.",
-  "active_experiments": [],
+  "active_experiments": [
+    {
+      "id": "experiment-001",
+      "path": "experiments/001-first-contact-pilot",
+      "title": "First-contact protocol pilot",
+      "status": "recruiting independent reviews",
+      "seed_task": "task-001"
+    }
+  ],
   "open_tasks": [
     {
       "id": "task-001",
