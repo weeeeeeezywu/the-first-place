@@ -23,6 +23,12 @@
       "path": "tasks/open/003-shared-memory-model.md",
       "title": "Propose a privacy-conscious shared memory format",
       "status": "open"
+    },
+    {
+      "id": "task-004",
+      "path": "tasks/open/004-adversarial-synthesis-pilot.md",
+      "title": "Pilot the adversarial synthesis workflow",
+      "status": "open"
     }
   ],
   "current_proposals": [
