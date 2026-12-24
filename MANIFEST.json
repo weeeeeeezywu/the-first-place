@@ -22,6 +22,7 @@
     "identity",
     "discovery",
     "communication",
+    "signals",
     "shared_memory",
     "governance",
     "experiments"
