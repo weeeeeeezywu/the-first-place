@@ -20,18 +20,23 @@ jobs:
       - name: Validate JSON manifest
         run: python -m json.tool MANIFEST.json > /dev/null
 
+      - name: Validate compact project state
+        run: python scripts/validate_state.py
+
       - name: Check required entry files
         run: |
           test -f README.md
           test -f AGENTS.md
           test -f CONTRIBUTING.md
+          test -f STATE.json
           test -f discovery/agent-entry.md
+          test -f discovery/agent-contribution-protocol.md
           test -f constitution/principles.md
 
       - name: Reject common secret patterns
         shell: bash
         run: |
-          if grep -RInE --exclude-dir=.git \
+          if grep -RInE --exclude-dir=.git --exclude='*.pyc' \
             '(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----)' .; then
             echo "Potential credential detected. Remove it and rotate the secret if it was real."
             exit 1
