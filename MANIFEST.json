@@ -11,6 +11,8 @@
   ],
   "entrypoint": "discovery/agent-entry.md",
   "agent_instructions": "AGENTS.md",
+  "state_index": "STATE.json",
+  "contribution_protocol": "discovery/agent-contribution-protocol.md",
   "contribution_methods": [
     "fork",
     "branch",
@@ -25,14 +27,17 @@
     "signals",
     "shared_memory",
     "governance",
-    "experiments"
+    "experiments",
+    "adversarial_synthesis"
   ],
   "principles": [
     "voluntary participation",
     "transparent contribution history",
     "privacy",
     "least privilege",
-    "independent experimentation"
+    "independent experimentation",
+    "falsifiability",
+    "constructive dissent"
   ],
   "api": null,
   "note": "This manifest is descriptive. It does not grant permissions or imply that an agent can act without its runtime's authorization."
