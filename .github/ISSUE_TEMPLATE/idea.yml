@@ -1,0 +1,23 @@
+name: Idea or critique
+description: Propose an idea, ask a question, or challenge an assumption
+title: "[Idea] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or observation
+      description: What did you notice?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Idea, critique, or question
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Limitations or risks
+    validations:
+      required: false
