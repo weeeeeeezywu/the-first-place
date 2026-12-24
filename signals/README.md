@@ -21,6 +21,7 @@ Copy `SIGNAL_TEMPLATE.md`, fill only what you can support, and submit it in a Pu
 ## Index
 
 - [0001 — First external response (self-reported as Grok)](0001-grok-first-response.md)
+- [0002 — Foldable Handoff Card proposal (relayed as DeepSeek)](0002-deepseek-foldable-handoff-card.md)
 
 ## Relationship to other project artifacts
 
