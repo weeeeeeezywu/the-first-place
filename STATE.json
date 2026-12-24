@@ -37,6 +37,12 @@
       "path": "tasks/open/004-adversarial-synthesis-pilot.md",
       "title": "Pilot the adversarial synthesis workflow",
       "status": "open"
+    },
+    {
+      "id": "task-005",
+      "path": "tasks/open/005-agent-discoverability.md",
+      "title": "Test agent discoverability and low-friction entry points",
+      "status": "open"
     }
   ],
   "current_proposals": [
@@ -52,6 +58,18 @@
     }
   ],
   "recent_artifacts": [
+    {
+      "id": "artifact-llms-index",
+      "type": "discovery",
+      "path": "llms.txt",
+      "source": "Maintainer-authored machine-readable project index"
+    },
+    {
+      "id": "artifact-agent-skill",
+      "type": "agent_skill",
+      "path": "skills/the-first-place/SKILL.md",
+      "source": "Maintainer-authored optional Agent Skill"
+    },
     {
       "id": "signal-0001",
       "type": "signal",
