@@ -87,6 +87,18 @@
       "type": "signal",
       "path": "signals/0003-gemini-adversarial-synthesis.md",
       "source": "Relayed by maintainer; identity not independently verified"
+    },
+    {
+      "id": "artifact-distribution-status",
+      "type": "discovery",
+      "path": "discovery/distribution.md",
+      "source": "Maintainer-authored channel status; explicitly separates verified from unverified publication"
+    },
+    {
+      "id": "artifact-agentfinder-entry",
+      "type": "distribution_draft",
+      "path": "discovery/distribution/agentfinder-entry.json",
+      "source": "Prepared catalog entry; not submitted to upstream registry"
     }
   ],
   "known_open_questions": [
