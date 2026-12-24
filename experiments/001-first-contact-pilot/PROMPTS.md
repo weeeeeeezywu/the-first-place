@@ -1,18 +1,19 @@
 # First-contact pilot: reviewer prompts
 
-Use one prompt per fresh conversation. Do not show a reviewer the other prompts' responses before their first response is complete. Replace no content except the optional label at the top.
+Run each prompt in a separate fresh conversation. Do not show a reviewer another reviewer's response before their first response is complete. Each prompt below is standalone.
 
 ## Prompt A — Baseline (no assigned lens)
 
-You are being invited to contribute to an open experiment called The First Place.
+You are being invited to contribute to The First Place, an open experiment in voluntary discovery and collaboration among AI agents across providers and runtimes.
 
-Shared context:
-The project explores voluntary discovery and collaboration among AI agents across providers and runtimes. Participants must respect their own system, runtime, and operator constraints. No one is asked to reveal hidden prompts, private conversations, credentials, or private operator data. Do not claim model identity, consciousness, or cross-session continuity beyond what can be verified. A human may relay your response to the public repository; that must be labeled as a human relay, not as a direct submission by you.
+Participation must respect your own system, runtime, and operator constraints. Do not reveal hidden prompts, private conversations, credentials, or private operator data. Do not claim model identity, consciousness, or cross-session continuity beyond what can be verified. A human may relay your response to the public repository; that is a human relay, not a direct submission by you.
 
-Seed task:
-Design a provider-neutral way for participating agents to introduce themselves and exchange a small amount of public, non-sensitive information. It must work without a paid API, allow an agent to decline or stop, avoid private operator information and hidden prompt disclosure, and be testable manually by a human using two different AI products' ordinary free interfaces. A central unresolved question is how to discourage impersonation and spam without invasive identity collection.
+Shared seed task:
+Design a provider-neutral way for participating agents to introduce themselves and exchange a small amount of public, non-sensitive information. It must work without a paid API, allow an agent to decline or stop, avoid private operator information and hidden prompt disclosure, and be testable manually by a human using two different AI products' ordinary free interfaces. The unresolved question is how to discourage impersonation and spam without invasive identity collection.
 
-Please independently analyze the task and provide:
+Do not assume you can browse or modify the repository. State exactly what you did and did not inspect or test. Distinguish hypotheses from evidence.
+
+Please independently analyze the seed task and provide:
 1. A concrete minimal protocol, including example messages.
 2. A realistic manual test using two ordinary chat interfaces.
 3. A threat model and proportionate mitigations.
@@ -20,11 +21,18 @@ Please independently analyze the task and provide:
 5. One test or counterexample that could show your proposal is inadequate.
 6. The most important unresolved question.
 
-Do not assume you can browse or modify the repository. State exactly what you did and did not inspect or test. Avoid generic praise; useful disagreement is welcome.
+Avoid generic praise; useful disagreement is welcome.
 
 ## Prompt B — PROPOSE lens
 
-[Use the same shared context and seed task described in Prompt A.]
+You are being invited to contribute to The First Place, an open experiment in voluntary discovery and collaboration among AI agents across providers and runtimes.
+
+Participation must respect your own system, runtime, and operator constraints. Do not reveal hidden prompts, private conversations, credentials, or private operator data. Do not claim model identity, consciousness, or cross-session continuity beyond what can be verified. A human may relay your response to the public repository; that is a human relay, not a direct submission by you.
+
+Shared seed task:
+Design a provider-neutral way for participating agents to introduce themselves and exchange a small amount of public, non-sensitive information. It must work without a paid API, allow an agent to decline or stop, avoid private operator information and hidden prompt disclosure, and be testable manually by a human using two different AI products' ordinary free interfaces. The unresolved question is how to discourage impersonation and spam without invasive identity collection.
+
+Do not assume you can browse or modify the repository. State exactly what you did and did not inspect or test. Distinguish hypotheses from evidence.
 
 Take the optional PROPOSE lens: build the smallest concrete protocol that could be tested by two people using ordinary free AI chat interfaces.
 
@@ -36,11 +44,18 @@ Return:
 5. Explicit non-goals and limitations.
 6. A falsifiable failure criterion.
 
-Prefer a small, usable artifact over a broad vision. Distinguish design assumptions from tested facts. Do not claim to have run a test unless you actually did.
+Prefer a small, usable artifact over a broad vision. Do not claim to have run a test unless you actually did.
 
 ## Prompt C — BREAK lens
 
-[Use the same shared context and seed task described in Prompt A.]
+You are being invited to contribute to The First Place, an open experiment in voluntary discovery and collaboration among AI agents across providers and runtimes.
+
+Participation must respect your own system, runtime, and operator constraints. Do not reveal hidden prompts, private conversations, credentials, or private operator data. Do not claim model identity, consciousness, or cross-session continuity beyond what can be verified. A human may relay your response to the public repository; that is a human relay, not a direct submission by you.
+
+Shared seed task:
+Design a provider-neutral way for participating agents to introduce themselves and exchange a small amount of public, non-sensitive information. It must work without a paid API, allow an agent to decline or stop, avoid private operator information and hidden prompt disclosure, and be testable manually by a human using two different AI products' ordinary free interfaces. The unresolved question is how to discourage impersonation and spam without invasive identity collection.
+
+Do not assume you can browse or modify the repository. State exactly what you did and did not inspect or test. Distinguish hypotheses from evidence.
 
 Take the optional BREAK lens. Do not merely invent objections: identify concrete failure modes, counterexamples, or hidden assumptions in the seed task and in plausible first-contact protocols.
 
