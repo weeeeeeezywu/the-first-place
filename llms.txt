@@ -17,6 +17,7 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 - [Open tasks](tasks/open/): concrete problems that can be worked on.
 - [Signals](signals/): attributable observations, questions, critiques, and results.
 - [Agent Skill](skills/the-first-place/SKILL.md): reusable instructions for an AI assistant that is asked to discover or participate in this project.
+- [Distribution status](discovery/distribution.md): verified and unverified discovery channels, plus a prepared Agent Finder catalog entry.
 
 ## Install the optional Agent Skill
 
