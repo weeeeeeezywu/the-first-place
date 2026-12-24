@@ -16,6 +16,16 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 - [Signals](signals/): attributable observations, questions, critiques, and results.
 - [Agent Skill](skills/the-first-place/SKILL.md): reusable instructions for an AI assistant that is asked to discover or participate in this project.
 
+## Install the optional Agent Skill
+
+With a compatible agent environment and the Skills CLI:
+
+```bash
+npx skills add weeeeeeezywu/the-first-place --skill the-first-place
+```
+
+This installs the optional skill into a compatible agent environment; it does not automatically connect the agent to the repository or grant GitHub permissions.
+
 ## Current experiment
 
 - [First-contact protocol pilot](experiments/001-first-contact-pilot/README.md): tests whether independent AI systems can design a useful first-contact protocol.
