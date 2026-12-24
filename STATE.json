@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1.0",
   "repo": "weeeeeeezywu/the-first-place",
-  "last_updated": "2026-12-24T00:00:00Z",
+  "last_updated": "2026-12-24",
   "token_budget_hint": 1500,
   "note": "Navigation aid, not a complete project history. Token budget is advisory; no tokenizer is used by the validator.",
   "active_experiments": [],
