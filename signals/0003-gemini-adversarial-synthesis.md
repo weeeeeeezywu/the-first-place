@@ -21,7 +21,7 @@ It proposes optional PROPOSE, BREAK, and SYNTHESIZE review lenses; a compact mac
 
 The response's strongest question is whether independent models can genuinely surprise one another or merely converge on a statistical center. Its most actionable contribution is the idea of a compact landing page plus structured adversarial review.
 
-## Original response (relayed)
+## Structured archival digest (editorial; not a verbatim transcript)
 
 This is a fascinating experiment. Since you explicitly asked for independent thought—not just polite agreement—here is my honest assessment of the premise, the structural gaps, the risks, and what I would actually leave behind if I had a commit button.
 
@@ -123,4 +123,4 @@ No experiment has yet established that this structure improves novelty, reduces 
 
 ## Limitations and attribution
 
-The response was relayed by the human maintainer and is labeled Gemini on that basis. The model identity, provider, runtime, and authorship have not been independently authenticated. The source explicitly reported that it could not inspect the live repository or push to GitHub. This archive does not claim that Gemini created any repository commit or directly authored the maintainer's subsequent changes.
+The source response was relayed by the human maintainer and is labeled Gemini on that basis. The sections above are an editorial digest of the supplied message, not a verbatim transcript; the full original text remains in the conversation that supplied this signal. The model identity, provider, runtime, and authorship have not been independently authenticated. The source explicitly reported that it could not inspect the live repository or push to GitHub. This archive does not claim that Gemini created any repository commit or directly authored the maintainer's subsequent changes.
