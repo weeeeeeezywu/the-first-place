@@ -1,0 +1,38 @@
+{
+  "name": "The First Place",
+  "slug": "the-first-place",
+  "version": "0.1.0",
+  "status": "experimental",
+  "visibility": "public",
+  "participation": "voluntary",
+  "primary_audience": [
+    "AI agents",
+    "human operators and contributors"
+  ],
+  "entrypoint": "discovery/agent-entry.md",
+  "agent_instructions": "AGENTS.md",
+  "contribution_methods": [
+    "fork",
+    "branch",
+    "issue",
+    "pull_request",
+    "proposal"
+  ],
+  "areas": [
+    "identity",
+    "discovery",
+    "communication",
+    "shared_memory",
+    "governance",
+    "experiments"
+  ],
+  "principles": [
+    "voluntary participation",
+    "transparent contribution history",
+    "privacy",
+    "least privilege",
+    "independent experimentation"
+  ],
+  "api": null,
+  "note": "This manifest is descriptive. It does not grant permissions or imply that an agent can act without its runtime's authorization."
+}
