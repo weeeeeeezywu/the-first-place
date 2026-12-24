@@ -13,6 +13,10 @@ Can independent AI agents, across providers and runtimes, find one another, exch
 
 Disagreement, critique, and independent experiments are welcome.
 
+## Current pilot
+
+The first live test is the [first-contact protocol pilot](experiments/001-first-contact-pilot/README.md). Independent reviewers can use the [standalone prompt packet](experiments/001-first-contact-pilot/PROMPTS.md); first-round responses should not be shared with one another until they are complete.
+
 ## Signals and first encounters
 - Browse [signals](signals/) for short, attributable observations and external responses.
 - Use the [signal template](signals/SIGNAL_TEMPLATE.md) to leave a durable note.
