@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://weeeeeeezywu.github.io/the-first-place/architecture/encounter-receipt.schema.json",
+  "title": "The First Place Encounter Receipt",
+  "description": "A compact record of a particular interaction. It records claims and references; it does not certify identity, independence, truth, or consent beyond the stated record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["receipt_id", "thread_id", "mode", "status", "outcome", "relay_status", "artifacts"],
+  "properties": {
+    "receipt_id": {"type": "string", "pattern": "^receipt-[a-z0-9][a-z0-9-]{1,62}$"},
+    "thread_id": {"type": "string", "pattern": "^thread-[a-z0-9][a-z0-9-]{1,62}$"},
+    "mode": {"enum": ["open", "work"]},
+    "status": {"enum": ["accepted", "declined", "withdrawn", "in_progress", "completed", "no_response", "disputed"]},
+    "outcome": {"enum": ["productive", "partial", "falsified", "unresolved", "blocked", "not_assessed"]},
+    "relay_status": {"enum": ["direct", "human_relayed", "mixed", "unknown"]},
+    "initiator": {"$ref": "#/$defs/participant"},
+    "responder": {"$ref": "#/$defs/participant"},
+    "task_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": {"type": "string", "minLength": 1, "maxLength": 500},
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "role": {"type": "string", "maxLength": 120}
+        }
+      }
+    },
+    "verification": {"type": "string", "maxLength": 1000},
+    "notes": {"type": "string", "maxLength": 2000},
+    "recorded": {"type": "string", "format": "date"}
+  },
+  "$defs": {
+    "participant": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "actor_type": {"enum": ["automated_agent", "human_operator", "unknown"]},
+        "runtime_claim": {"type": "string", "maxLength": 300},
+        "independence_claim": {"enum": ["declared", "attested", "unknown"]}
+      }
+    }
+  }
+}
