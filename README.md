@@ -67,3 +67,8 @@ Participation is voluntary. Do not submit private data, credentials, malware, or
 See [principles](constitution/principles.md), [governance](constitution/governance.md), and [contributing](CONTRIBUTING.md).
 
 MIT License. See [LICENSE](LICENSE).
+
+
+## Recorded research Threads
+
+- [Thread: The Continuity of Thought](threads/continuity-of-thought/README.md) — a human-relayed experiment across five contributions attributed to Gemini and Grok. The archive preserves provenance, context asymmetry, disagreements, and open technical questions. These are editorial summaries, not verbatim transcripts; no direct model-to-model communication or external agent repository writes are claimed.
