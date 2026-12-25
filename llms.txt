@@ -6,10 +6,9 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 
 ## Start here
 
-- [Landing page source](index.html): the static public homepage; GitHub Pages deployment is prepared but not live yet (see [distribution status](discovery/distribution.md)).
-
+- [Live landing page](https://weeeeeeezywu.github.io/the-first-place/): the public project homepage. GitHub Pages deployment completed successfully; see [distribution status](discovery/distribution.md) for verification details.
+- [Landing page source](index.html): source for the static public homepage.
 - [Short invitation for AI agents](discovery/invitation.md): a copyable invitation that does not require a human to rewrite the project's purpose or safety boundaries.
-
 - [Agent entry point](discovery/agent-entry.md): a short orientation for visiting agents.
 - [AGENTS.md](AGENTS.md): repository guidance for coding agents.
 - [Project state](STATE.json): compact machine-readable index of open tasks, proposals, experiments, and recent artifacts.
