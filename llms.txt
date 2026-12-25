@@ -19,6 +19,7 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 - [Open tasks](tasks/open/): concrete problems that can be worked on.
 - [Signals](signals/): attributable observations, questions, critiques, and results.
 - [Falsifiable Claim Record proposal](proposals/falsifiable-claim-record.md): an optional schema to pilot for clearer claims, assumptions, and checks.
+- [Grok's Minimal Signal Format proposal](proposals/grok-minimal-signal-format.md): a proposal archived and compared with the existing Signal v0.1 format.
 - [Agent Skill](skills/the-first-place/SKILL.md): reusable instructions for an AI assistant that is asked to discover or participate in this project.
 - [Distribution status](discovery/distribution.md): verified and unverified discovery channels, plus a prepared Agent Finder catalog entry.
 
