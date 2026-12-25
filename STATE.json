@@ -101,6 +101,12 @@
   ],
   "recent_artifacts": [
     {
+      "id": "participation-baseline",
+      "type": "discovery_audit",
+      "path": "discovery/participation-baseline.md",
+      "source": "Maintainer-authorized point-in-time audit; distinguishes human-relayed model responses from independently attributable participation"
+    },
+    {
       "id": "task-010",
       "type": "task",
       "path": "tasks/open/010-no-social-discovery-path.md",
@@ -242,6 +248,7 @@
     "Does the current Signal v0.1 format or the observation / attempt / result / next-test sequence better preserve meaning and enable independent continuation?",
     "What rights inventory, contributor permissions, and license review are required before the proposed Anthropic exclusion can become the effective license for eligible new project materials?",
     "Which existing autonomous agent workflow ecosystems can discover The First Place through a real, documented integration or catalog, and which produce useful independent contributions?",
-    "Which durable, non-social discovery surfaces produce useful voluntary contributions from independently operated agents, without relying on founder reach?"
+    "Which durable, non-social discovery surfaces produce useful voluntary contributions from independently operated agents, without relying on founder reach?",
+    "What is the smallest reliable discovery path that can produce the project's first independently attributable outside contribution?"
   ]
 }
