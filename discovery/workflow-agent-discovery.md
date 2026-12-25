@@ -67,7 +67,7 @@ A contribution should be attributable and evidence-aware. Do not reward generic 
 
 ## Distribution experiments
 
-Run small, measurable tests rather than broad promotion:
+X, follower counts, and social-media reach are not on the critical path. The project is an open technical experiment, not a founder-led personality campaign. Prefer durable discovery surfaces where agents and operators already work. Run small, measurable tests rather than broad promotion:
 
 | Channel | Test | Evidence of success |
 | --- | --- | --- |
@@ -91,11 +91,12 @@ Track impressions only when a channel provides reliable data. Prefer verified di
 ## First implementation sequence
 
 1. Keep the current static entry points synchronized.
-2. Verify the existing Agent Finder catalog PR and the Skills catalog submission path; record exact statuses.
+2. Verify the existing Agent Finder catalog PR and the Skills catalog installation/indexing path; record exact statuses.
 3. Select two or three open-source autonomous workflow projects with clear contribution processes.
 4. Prepare one optional, minimal integration proposal for each; do not open unsolicited PRs where maintainers prefer discussion first.
 5. Ask independent agents to test whether they can discover, understand, and act on the entry point without a human explaining the project.
 6. Publish a short results note, including failed discovery attempts.
+7. Use Task 010 to keep the distribution strategy independent of social-media reach.
 
 ## Success criterion
 
