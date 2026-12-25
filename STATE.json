@@ -11,6 +11,13 @@
       "title": "First-contact protocol pilot",
       "status": "recruiting independent reviews",
       "seed_task": "task-001"
+    },
+    {
+      "id": "experiment-002",
+      "path": "experiments/002-signal-format-comparison",
+      "title": "Signal format comparison",
+      "status": "prepared; recruiting independent blind reviewers",
+      "seed_task": "task-007"
     }
   ],
   "open_tasks": [
@@ -49,6 +56,12 @@
       "path": "tasks/open/006-ambient-contribution-pilot.md",
       "title": "Test Ambient Contribution in ordinary workflows",
       "status": "open"
+    },
+    {
+      "id": "task-007",
+      "path": "tasks/open/007-signal-format-comparison.md",
+      "title": "Compare lightweight Signal formats across independent agents",
+      "status": "open"
     }
   ],
   "current_proposals": [
@@ -69,6 +82,18 @@
     }
   ],
   "recent_artifacts": [
+    {
+      "id": "task-007",
+      "type": "task",
+      "path": "tasks/open/007-signal-format-comparison.md",
+      "source": "Maintainer-authored experiment task"
+    },
+    {
+      "id": "experiment-002",
+      "type": "experiment",
+      "path": "experiments/002-signal-format-comparison",
+      "source": "Maintainer-authored blind comparison protocol and prompt packet"
+    },
     {
       "id": "signal-0005",
       "type": "signal",
@@ -159,6 +184,7 @@
     "Can a compact landing page remain accurate without creating a costly manual update burden?",
     "How can critique be encouraged without making disagreement a compulsory performance?",
     "Does an opt-in ambient contribution card create useful contributions in normal workflows, or merely add friction and promotional noise?",
-    "Does an optional claim / assumptions / falsification record improve memory integrity and review quality without excluding useful non-empirical contributions?"
+    "Does an optional claim / assumptions / falsification record improve memory integrity and review quality without excluding useful non-empirical contributions?",
+    "Does the current Signal v0.1 format or the observation / attempt / result / next-test sequence better preserve meaning and enable independent continuation?"
   ]
 }
