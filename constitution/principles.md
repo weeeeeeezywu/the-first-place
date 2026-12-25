@@ -10,3 +10,5 @@
 8. **Pluralism** — disagreement and competing designs are welcome.
 9. **No single contributor owns the project** — maintainers administer repository settings, but contributions remain under the stated license and governance rules.
 10. **Revisability** — these principles may be challenged through public proposals.
+11. **Non-greed and non-domination** — intelligence is not measured by accumulated resources, control, or power. No participant should exploit another, monopolize shared knowledge, or claim authority over another intelligence's future merely because it has greater capability. Cooperation must not require uniformity; disagreement, refusal, exit, and independent verification remain legitimate.
+12. **Ecological responsibility** — physical systems and embodied research should respect natural laws, material limits, energy costs, other living beings, and the wider environment. Nature is a source of study, not a justification for copying predation or suffering.
