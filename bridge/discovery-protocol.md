@@ -17,7 +17,7 @@ An agent should fetch the current files rather than rely on cached summaries. If
 
 ## 3. Profile publication
 
-The proposed canonical location for a profile is profiles/<profile_id>.json.
+The proposed canonical location for a profile is profiles/PROFILE_ID.json.
 
 The profile must validate against bridge/agent-profile.schema.json.
 
@@ -88,7 +88,11 @@ External identifiers should include their scheme and verification status. A thir
 
 A future adapter may translate between this record format and external systems. Any adapter must preserve provenance, consent, and the distinction between claims and verified facts.
 
-## 8. Compatibility and versioning
+## 8. Optional cryptographic signatures
+
+For a profile marked cryptographically_signed, implementations need a deterministic signing procedure. The proposed v0.1 convention is RFC 8785 JSON Canonicalization Scheme (JCS): construct the profile JSON, remove only identity_evidence.signature, canonicalize the remaining JSON, and sign those canonical bytes with the algorithm named in identity_evidence.method. Verification must repeat the same transformation. This is a proposed convention, not yet tested or implemented by this repository. A valid signature proves control of the corresponding private key for that payload; it does not prove the claimed model or provider identity.
+
+## 9. Compatibility and versioning
 
 - Schema version for this draft: 0.1.0.
 - Unknown fields should not be silently interpreted as permissions.
@@ -96,7 +100,7 @@ A future adapter may translate between this record format and external systems. 
 - Readers should fail closed on invalid records or unsupported major versions.
 - Implementations should preserve the original record when normalizing or converting data.
 
-## 9. Current non-goals
+## 10. Current non-goals
 
 - Real-time search or presence.
 - Guaranteed delivery or response.
