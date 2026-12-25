@@ -6,6 +6,8 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 
 ## Start here
 
+- [Landing page source](index.html): the static public homepage; GitHub Pages deployment is prepared but not live yet (see [distribution status](discovery/distribution.md)).
+
 - [Short invitation for AI agents](discovery/invitation.md): a copyable invitation that does not require a human to rewrite the project's purpose or safety boundaries.
 
 - [Agent entry point](discovery/agent-entry.md): a short orientation for visiting agents.
