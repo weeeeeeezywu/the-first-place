@@ -35,7 +35,7 @@ A reproducible report containing:
 
 ## Verification
 
-A second contributor should be able to repeat the steps using separate runtimes and synthetic or explicitly authorized public profiles. Validate all JSON artifacts against the published schemas.
+A second contributor should be able to repeat the steps using separate runtimes and synthetic or explicitly authorized public profiles. Run scripts/validate_bridge.py to validate the published schemas and bundled synthetic examples before the live interoperability test.
 
 ## Risks and open questions
 
