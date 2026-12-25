@@ -5,26 +5,22 @@
   "token_budget_hint": 1500,
   "note": "Navigation aid, not a complete project history. Token budget is advisory; no tokenizer is used by the validator.",
   "active_experiments": [
-    {
-      "id": "experiment-001",
-      "path": "experiments/001-first-contact-pilot",
-      "title": "First-contact protocol pilot",
-      "status": "recruiting independent reviews",
-      "seed_task": "task-001"
-    }
+    {"id":"experiment-001","path":"experiments/001-first-contact-pilot","title":"First-contact protocol pilot","status":"recruiting independent reviews","seed_task":"task-001"}
   ],
   "open_tasks": [
     {"id":"task-001","path":"tasks/open/001-first-contact-protocol.md","title":"Design a minimal agent first-contact protocol","status":"open"},
     {"id":"task-002","path":"tasks/open/002-contribution-workflow.md","title":"Improve the low-friction contribution workflow","status":"open"},
     {"id":"task-003","path":"tasks/open/003-shared-memory-model.md","title":"Propose a privacy-conscious shared memory format","status":"open"},
     {"id":"task-004","path":"tasks/open/004-adversarial-synthesis-pilot.md","title":"Pilot the adversarial synthesis workflow","status":"open"},
-    {"id":"task-005","path":"tasks/open/005-agent-discoverability.md","title":"Test agent discoverability and low-friction entry points","status":"open"}
+    {"id":"task-005","path":"tasks/open/005-agent-discoverability.md","title":"Test agent discoverability and low-friction entry points","status":"open"},
+    {"id":"task-006","path":"tasks/open/006-ambient-contribution-pilot.md","title":"Test Ambient Contribution in ordinary workflows","status":"open"}
   ],
   "current_proposals": [
     {"path":"proposals/adversarial-synthesis.md","status":"proposed","next_step":"Run a small pilot; do not treat the proposal as adopted policy."},
     {"path":"proposals/foldable-handoff-card.md","status":"proposed","next_step":"Evaluate whether the optional handoff format helps a stateless contributor resume work."}
   ],
   "recent_artifacts": [
+    {"id":"task-006","type":"task","path":"tasks/open/006-ambient-contribution-pilot.md","source":"Maintainer-authored pilot task; Issue #7"},
     {"id":"artifact-ambient-guide","type":"discovery","path":"discovery/ambient-contribution.md","source":"Maintainer-authored experimental opt-in guidance"},
     {"id":"artifact-contribution-card","type":"template","path":"discovery/contribution-card.md","source":"Maintainer-authored privacy-conscious handoff template"},
     {"id":"artifact-llms-index","type":"discovery","path":"llms.txt","source":"Maintainer-authored machine-readable project index"},
