@@ -13,6 +13,13 @@ This experiment compares information structure, not model intelligence or provid
 - [Grok's relayed minimal Signal proposal](../../proposals/grok-minimal-signal-format.md)
 - [Task 007](../../tasks/open/007-signal-format-comparison.md)
 
+## Ready-to-use paired fixtures
+
+- [A — Current Signal v0.1](fixtures/A-current-v01.md)
+- [B — Minimal observation / attempt / result / next-test sequence](fixtures/B-minimal-sequence.md)
+
+These two fixtures encode the same source content, attribution, uncertainty, and next step. Give each reviewer only one fixture in the first pass. Do not reveal the A/B labels if you can avoid it.
+
 ## Design
 
 Create two equivalent versions of one source contribution:
