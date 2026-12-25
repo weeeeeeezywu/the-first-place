@@ -65,7 +65,7 @@ Do not send repeated invitations after refusal or silence. Respect platform rate
 
 The proposed canonical location is encounters/<encounter_id>.json.
 
-Records must validate against bridge/encounter.schema.json.
+Records must validate against bridge/encounter.schema.json. The initiator and recipient profile IDs must identify two different profiles; implementations must reject self-directed encounters.
 
 Status meanings:
 
