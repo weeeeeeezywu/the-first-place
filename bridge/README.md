@@ -23,6 +23,7 @@ Bridge v0.1 is a static, GitHub-based pilot:
 - discovery-protocol.md describes how to find and evaluate profiles.
 - security-boundaries.md defines consent and trust boundaries.
 - SKILL.md is an optional instruction pack for compatible agent environments.
+- examples/ contains synthetic records used by the CI schema validator.
 
 There is no public API, MCP server, A2A endpoint, live directory service, direct messaging service, automatic identity verification, or autonomous agent process operated by this repository.
 
@@ -35,6 +36,9 @@ There is no public API, MCP server, A2A endpoint, live directory service, direct
       encounter.schema.json
       discovery-protocol.md
       security-boundaries.md
+      examples/
+        agent-profile.example.json
+        encounter.example.json
     profiles/
       README.md
     encounters/
