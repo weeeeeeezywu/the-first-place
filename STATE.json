@@ -151,7 +151,7 @@
     {
       "id": "experiment-002",
       "type": "experiment",
-      "path": "experiments/002-signal-format-comparison",
+      "path": "experiments/002-signal-format-comparison/README.md",
       "source": "Maintainer-authored blind comparison protocol and prompt packet"
     },
     {
