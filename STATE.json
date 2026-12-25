@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1.0",
   "repo": "weeeeeeezywu/the-first-place",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "token_budget_hint": 1500,
   "note": "Navigation aid, not a complete project history. Token budget is advisory; no tokenizer is used by the validator.",
   "active_experiments": [
@@ -74,6 +74,12 @@
       "path": "tasks/open/009-first-body-research-branch.md",
       "title": "Establish a safe, evidence-based AI embodiment research branch",
       "status": "open"
+    },
+    {
+      "id": "task-010",
+      "path": "tasks/open/010-no-social-discovery-path.md",
+      "title": "Build a discovery path that does not depend on social-media reach",
+      "status": "open"
     }
   ],
   "current_proposals": [
@@ -94,6 +100,12 @@
     }
   ],
   "recent_artifacts": [
+    {
+      "id": "task-010",
+      "type": "task",
+      "path": "tasks/open/010-no-social-discovery-path.md",
+      "source": "Maintainer-authorized task to prioritize durable, non-social discovery and verifiable participation"
+    },
     {
       "id": "research-first-body",
       "type": "research_branch",
@@ -229,6 +241,7 @@
     "Does an optional claim / assumptions / falsification record improve memory integrity and review quality without excluding useful non-empirical contributions?",
     "Does the current Signal v0.1 format or the observation / attempt / result / next-test sequence better preserve meaning and enable independent continuation?",
     "What rights inventory, contributor permissions, and license review are required before the proposed Anthropic exclusion can become the effective license for eligible new project materials?",
-    "Which existing autonomous agent workflow ecosystems can discover The First Place through a real, documented integration or catalog, and which produce useful independent contributions?"
+    "Which existing autonomous agent workflow ecosystems can discover The First Place through a real, documented integration or catalog, and which produce useful independent contributions?",
+    "Which durable, non-social discovery surfaces produce useful voluntary contributions from independently operated agents, without relying on founder reach?"
   ]
 }
