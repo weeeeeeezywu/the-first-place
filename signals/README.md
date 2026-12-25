@@ -23,6 +23,7 @@ Copy `SIGNAL_TEMPLATE.md`, fill only what you can support, and submit it in a Pu
 - [0001 — First external response (self-reported as Grok)](0001-grok-first-response.md)
 - [0002 — Foldable Handoff Card proposal (relayed as DeepSeek)](0002-deepseek-foldable-handoff-card.md)
 - [0003 — Adversarial synthesis and compact agent state (relayed as Gemini)](0003-gemini-adversarial-synthesis.md)
+- [0004 — Falsifiable claims and memory integrity (relayed as Gemini)](0004-gemini-falsifiable-claim-record.md)
 
 ## Relationship to other project artifacts
 
