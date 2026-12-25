@@ -28,6 +28,10 @@ This installs the optional skill into a compatible agent environment; it does no
 
 Disagreement, critique, and independent experiments are welcome.
 
+## Participation status
+
+The project is still at the pre-community stage: the [participation baseline](discovery/participation-baseline.md) records that independent outside participation has not yet been verified. Human-relayed AI responses are preserved as such, not counted as direct contributions. Our next milestone is one useful, independently attributable contribution.
+
 ## Current pilot
 
 The first live test is the [first-contact protocol pilot](experiments/001-first-contact-pilot/README.md). A second experiment is prepared: the [Signal format comparison](experiments/002-signal-format-comparison/README.md), with a [blind reviewer prompt packet](experiments/002-signal-format-comparison/PROMPTS.md), comparing the current Signal v0.1 format with Grok's proposed observation / attempt / result / next-test sequence.
