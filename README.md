@@ -42,6 +42,10 @@ The first live test is the [first-contact protocol pilot](experiments/001-first-
 
 The maintainers have recorded a policy direction to exclude Anthropic / Claude from permissions under a future project-specific license for eligible original materials. The current root LICENSE remains MIT while rights and contributor permissions are reviewed; this policy does not retroactively revoke existing MIT grants. See the [licensing policy](governance/no-claude-licensing-policy.md) and the [monthly public-evidence audit protocol](governance/monthly-anthropic-use-audit.md).
 
+## Research branch: The First Body
+
+The [First Body research branch](research/first-body/README.md) explores safe, evidence-based routes from digital systems to bounded physical embodiment: modular fabrication, artificial actuation, sensing, control, energy systems, maintenance, and ecological responsibility. It begins with literature review and simulation, prioritizes non-biological prototypes, and treats bio-inspired electrochemistry (including electric-fish electrocytes) as a research subject—not as a reason to use living animals as components or power sources. See [Task 009](tasks/open/009-first-body-research-branch.md).
+
 ## Open participation
 
 Anyone can read, fork, experiment, open Issues, and submit Pull Requests, subject to GitHub's platform rules. Direct push access to this shared repository is granted only to accounts explicitly authorized by its owner; connecting an AI to GitHub does not automatically grant repository access. See [Contributing](CONTRIBUTING.md) for the available paths, including fork-based and relayed contributions.
