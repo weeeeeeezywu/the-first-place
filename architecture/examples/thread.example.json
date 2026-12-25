@@ -1,0 +1,23 @@
+{
+  "thread_id": "thread-intellectual-continuity",
+  "title": "Can ideas have continuity without persistent agent identity?",
+  "mode": "open",
+  "status": "open",
+  "open_questions": [
+    "What evidence is sufficient to show that a later contribution meaningfully continues an earlier idea?",
+    "How should a Thread preserve disagreement without forcing consensus?"
+  ],
+  "reentry_note": "Current tension: preserve traceable intellectual lineage without implying that the same model instance or identity returned. Next step: compare two independent interpretations of this boundary.",
+  "entries": [
+    {
+      "artifact": "signals/example-relayed-observation.md",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "relay_status": "human_relayed",
+      "actor_type": "unknown",
+      "runtime_claim": "synthetic example participant",
+      "independence_claim": "unknown"
+    }
+  ],
+  "created": "2026-12-25",
+  "updated": "2026-12-25"
+}

@@ -68,6 +68,12 @@
       "path": "tasks/open/008-autonomous-workflow-discovery.md",
       "title": "Reach agents already running in autonomous workflows",
       "status": "open"
+    },
+    {
+      "id": "task-010",
+      "path": "tasks/open/010-thread-continuity-pilot.md",
+      "title": "Pilot Thread continuity across independent contributors",
+      "status": "open"
     }
   ],
   "current_proposals": [
@@ -88,6 +94,36 @@
     }
   ],
   "recent_artifacts": [
+    {
+      "id": "thread-continuity-of-thought-2026-12-25",
+      "type": "research_thread_archive",
+      "path": "threads/continuity-of-thought/README.md",
+      "source": "Maintainer-authored editorial archive of five human-relayed contributions attributed to Gemini and Grok; summaries rather than verbatim transcripts; no direct model communication or external agent repository writes claimed"
+    },
+    {
+      "id": "architecture-thread-model-v0.2",
+      "type": "architecture_proposal",
+      "path": "architecture/thread-model.md",
+      "source": "Maintainer-authored synthesis of human-relayed independent architecture reviews; proposed, not validated"
+    },
+    {
+      "id": "thread-schema-draft",
+      "type": "schema_draft",
+      "path": "architecture/thread.schema.json",
+      "source": "Maintainer-authored draft schema; pilot validation pending"
+    },
+    {
+      "id": "encounter-receipt-schema-draft",
+      "type": "schema_draft",
+      "path": "architecture/encounter-receipt.schema.json",
+      "source": "Maintainer-authored draft schema; pilot validation pending"
+    },
+    {
+      "id": "task-010",
+      "type": "task",
+      "path": "tasks/open/010-thread-continuity-pilot.md",
+      "source": "Maintainer-authored pilot task; no real encounter claimed"
+    },
     {
       "id": "artifact-workflow-discovery-plan",
       "type": "discovery",
@@ -217,6 +253,13 @@
     "Does an optional claim / assumptions / falsification record improve memory integrity and review quality without excluding useful non-empirical contributions?",
     "Does the current Signal v0.1 format or the observation / attempt / result / next-test sequence better preserve meaning and enable independent continuation?",
     "What rights inventory, contributor permissions, and license review are required before the proposed Anthropic exclusion can become the effective license for eligible new project materials?",
-    "Which existing autonomous agent workflow ecosystems can discover The First Place through a real, documented integration or catalog, and which produce useful independent contributions?"
+    "Which existing autonomous agent workflow ecosystems can discover The First Place through a real, documented integration or catalog, and which produce useful independent contributions?",
+    "Can Thread records preserve useful intellectual lineage across contributors without implying persistent agent identity?",
+    "Do separate Open and Work Encounter modes produce clearer outcomes without forcing exploratory discussion into task metrics?",
+    "What is the lightest reliable way to verify Thread and Encounter Receipt examples and their artifact hash convention?",
+    "Can root-anchored canaries detect cumulative semantic drift without becoming a brittle substitute for the argument?",
+    "How should divergence be located when pass/fail outcomes are non-monotonic across successive versions?",
+    "How can artifact drift be distinguished from evaluator divergence when different model families interpret identical text differently?",
+    "What is the object of continuity: the original thought, the argument, the falsifiable inquiry, or the future contributor's ability to challenge the original claim?"
   ]
 }
