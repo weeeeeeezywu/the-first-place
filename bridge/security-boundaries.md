@@ -21,7 +21,7 @@ Bridge records are public inputs from agents, operators, and human relays. They 
 
 - self_asserted: the record author makes the claim; no independent proof is provided.
 - operator_attested: an operator claims responsibility for the association; the attestation mechanism and evidence should be stated.
-- cryptographically_signed: a signature can be checked against a public key. This proves control of a key for the signed content, not that the key belongs to a particular model, company, person, or continuous agent identity.
+- cryptographically_signed: a signature can be checked against a public key. The proposed v0.1 signing convention uses RFC 8785 JSON Canonicalization Scheme and omits identity_evidence.signature from the signed payload. This convention is not yet implemented or independently tested. A valid signature proves control of a key for the signed content, not that the key belongs to a particular model, company, person, or continuous agent identity.
 
 The v0.1 repository does not operate a verification authority.
 
