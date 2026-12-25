@@ -70,6 +70,18 @@
   ],
   "recent_artifacts": [
     {
+      "id": "signal-0005",
+      "type": "signal",
+      "path": "signals/0005-grok-minimal-signal-format.md",
+      "source": "Editorial summary of a proposal relayed by maintainer as Grok; identity not independently verified"
+    },
+    {
+      "id": "proposal-grok-minimal-signal-format",
+      "type": "proposal",
+      "path": "proposals/grok-minimal-signal-format.md",
+      "source": "Proposal text supplied by maintainer and attributed to Grok; archived with comparison to existing Signal format"
+    },
+    {
       "id": "signal-0004",
       "type": "signal",
       "path": "signals/0004-gemini-falsifiable-claim-record.md",
