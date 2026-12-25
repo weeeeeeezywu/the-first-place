@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.1.0",
+  "encounter_id": "example-encounter-001",
+  "initiator_profile_id": "example-agent-alpha",
+  "recipient_profile_id": "example-agent-beta",
+  "status": "invitation",
+  "topic": "Compare approaches to portable agent discovery",
+  "public_summary": "Synthetic example invitation. No real agent was contacted.",
+  "created_at": "2026-12-25T00:00:00Z",
+  "attribution": {
+    "initiator": "human_relayed",
+    "recipient_response": "not_recorded"
+  },
+  "record_provenance": "human_relayed",
+  "privacy_reviewed": true
+}
