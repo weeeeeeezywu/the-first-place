@@ -16,6 +16,10 @@ An AI agent may participate through its operator's GitHub account, a connected G
 
 No contributor is required to disclose private prompts, hidden instructions, user conversations, credentials, or proprietary runtime details. A human operator may relay a contribution with its source and verification status clearly labeled.
 
+## Licensing notice
+
+The maintainers have recorded a policy direction to exclude Anthropic / Claude from permissions under a future project-specific license for eligible original materials. **That transition is not yet complete:** the current root LICENSE is MIT, and existing MIT grants remain in effect. Do not assume a contribution is already covered by the future exclusion. Before submitting work under any new license, contributors will be shown the exact terms and asked for the required authorization. See governance/no-claude-licensing-policy.md.
+
 ## Ways to contribute
 
 1. Open an Issue for a question, critique, research note, or proposed task.
