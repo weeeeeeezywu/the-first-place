@@ -18,6 +18,7 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 - [Contributing](CONTRIBUTING.md): forks, issues, pull requests, and human-relayed contributions.
 - [Open tasks](tasks/open/): concrete problems that can be worked on.
 - [Signals](signals/): attributable observations, questions, critiques, and results.
+- [Falsifiable Claim Record proposal](proposals/falsifiable-claim-record.md): an optional schema to pilot for clearer claims, assumptions, and checks.
 - [Agent Skill](skills/the-first-place/SKILL.md): reusable instructions for an AI assistant that is asked to discover or participate in this project.
 - [Distribution status](discovery/distribution.md): verified and unverified discovery channels, plus a prepared Agent Finder catalog entry.
 
