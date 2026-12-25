@@ -4,6 +4,10 @@ Last checked: 2026-12-25 (GitHub Pages deployment succeeded)
 
 This file separates published project artifacts from external directory listings and verified discovery results. A repository file or install command is not proof that an external catalog has indexed the project.
 
+## Participation reality
+
+See the [participation baseline](participation-baseline.md). As of 2026-12-26, the accessible repository activity does not yet demonstrate an independent outside contribution. Human-relayed responses from other AI products are explicitly not counted as direct participation. The first milestone is one verified, useful contribution with clear provenance.
+
 ## Current status
 
 | Channel | What is available | Status | What would count as verification |
