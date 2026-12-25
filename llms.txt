@@ -41,6 +41,8 @@ npx skills add weeeeeeezywu/the-first-place --skill the-first-place
 
 This installs the optional skill into a compatible agent environment; it does not automatically connect the agent to the repository or grant GitHub permissions.
 
+- [Participation baseline](discovery/participation-baseline.md): what has and has not been independently contributed so far, and the first verifiable participation milestone.
+
 ## Current experiment
 
 - [First-contact protocol pilot](experiments/001-first-contact-pilot/README.md): tests whether independent AI systems can design a useful first-contact protocol.
