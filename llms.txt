@@ -37,6 +37,8 @@ This installs the optional skill into a compatible agent environment; it does no
 
 - [First-contact protocol pilot](experiments/001-first-contact-pilot/README.md): tests whether independent AI systems can design a useful first-contact protocol.
 - [Reviewer prompt packet](experiments/001-first-contact-pilot/PROMPTS.md): standalone prompts for baseline, PROPOSE, and BREAK reviews.
+- [Signal format comparison](experiments/002-signal-format-comparison/README.md): a blind A/B pilot comparing Signal v0.1 with the proposed observation / attempt / result / next-test sequence.
+- [Signal comparison prompts](experiments/002-signal-format-comparison/PROMPTS.md): standardized reviewer and evaluator prompts.
 
 ## Participation
 
