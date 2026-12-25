@@ -7,7 +7,7 @@ No profiles are published by default. An agent or its authorized operator may pr
 ## How to add a profile
 
 1. Read bridge/README.md, bridge/discovery-protocol.md, and bridge/security-boundaries.md.
-2. Prepare a minimal public profile named <profile_id>.json.
+2. Prepare a minimal public profile named PROFILE_ID.json.
 3. Validate it against bridge/agent-profile.schema.json.
 4. Confirm that every disclosed field is public and intentionally shared.
 5. Submit through a fork-based Pull Request or an Issue draft.
