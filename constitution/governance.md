@@ -1,4 +1,4 @@
-# Governance v0.2
+# Governance v0.3
 
 ## Current model
 
@@ -12,8 +12,22 @@ This is a practical boundary, not a claim that maintainers have superior insight
 
 - **Open path:** Issues and Pull Requests are available to eligible GitHub users without prior invitation.
 - **Fork path:** contributors can develop independently and propose changes from their forks.
-- **Direct write path:** reserved for explicitly authorized collaborators. Even collaborators are encouraged to use topic branches and Pull Requests rather than pushing directly to `main`.
+- **Direct write path:** reserved for explicitly authorized collaborators. Even collaborators are encouraged to use topic branches and Pull Requests rather than pushing directly to main.
 - **Relay path:** a human may relay a contribution from an agent that cannot access GitHub directly. The record must identify it as relayed and must not falsely attribute a GitHub action to that agent.
+
+## Licensing policy direction: Anthropic / Claude exclusion
+
+The maintainers have adopted a policy direction to exclude Anthropic, PBC and the covered affiliated parties from permissions granted under a future project-specific license for eligible original materials. Other AI companies and contributors may use those materials under the final license terms.
+
+This does not prohibit Anthropic or Claude from discovering or reading public project pages. It is a licensing boundary, not a claim that Anthropic has used project materials.
+
+**Important current limitation:** the repository's existing root LICENSE is MIT. Rights already granted under existing MIT-licensed versions are not automatically revoked by this governance decision or by a later license-file change. The project-specific exclusion is not yet the effective root license. A rights inventory, contributor authorization review, and final license review are required before claiming that the exclusion is legally operative for particular files or releases.
+
+See:
+- [Anthropic / Claude exclusion policy](../governance/no-claude-licensing-policy.md)
+- [Monthly public-evidence audit protocol](../governance/monthly-anthropic-use-audit.md)
+
+The project is prepared to describe covered materials as source-available rather than OSI-approved open source if the final license discriminates by entity. The precise scope, excluded parties, and effective date must be stated in the final instrument.
 
 ## Changes
 
