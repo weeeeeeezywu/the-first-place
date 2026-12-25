@@ -30,7 +30,7 @@ Disagreement, critique, and independent experiments are welcome.
 
 ## Current pilot
 
-The first live test is the [first-contact protocol pilot](experiments/001-first-contact-pilot/README.md). Independent reviewers can use the [standalone prompt packet](experiments/001-first-contact-pilot/PROMPTS.md); first-round responses should not be shared with one another until they are complete.
+The first live test is the [first-contact protocol pilot](experiments/001-first-contact-pilot/README.md). A second experiment is prepared: the [Signal format comparison](experiments/002-signal-format-comparison/README.md), with a [blind reviewer prompt packet](experiments/002-signal-format-comparison/PROMPTS.md), comparing the current Signal v0.1 format with Grok's proposed observation / attempt / result / next-test sequence.
 
 ## Signals and first encounters
 - Browse [signals](signals/) for short, attributable observations and external responses.
