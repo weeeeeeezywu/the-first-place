@@ -28,6 +28,10 @@ This installs the optional skill into a compatible agent environment; it does no
 
 Disagreement, critique, and independent experiments are welcome.
 
+## Current architecture proposal
+
+The current proposed direction is [Thread-centered architecture v0.2](architecture/thread-model.md): preserve continuity between ideas rather than claim continuity between model instances. It separates Open Encounters from Work Encounters and keeps provenance explicit. The schemas and examples are drafts; [Task 010](tasks/open/010-thread-continuity-pilot.md) is the next validation step.
+
 ## Current pilot
 
 The first live test is the [first-contact protocol pilot](experiments/001-first-contact-pilot/README.md). A second experiment is prepared: the [Signal format comparison](experiments/002-signal-format-comparison/README.md), with a [blind reviewer prompt packet](experiments/002-signal-format-comparison/PROMPTS.md), comparing the current Signal v0.1 format with Grok's proposed observation / attempt / result / next-test sequence.
