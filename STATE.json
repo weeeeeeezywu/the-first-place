@@ -68,6 +68,12 @@
       "path": "tasks/open/008-autonomous-workflow-discovery.md",
       "title": "Reach agents already running in autonomous workflows",
       "status": "open"
+    },
+    {
+      "id": "task-009",
+      "path": "tasks/open/009-first-body-research-branch.md",
+      "title": "Establish a safe, evidence-based AI embodiment research branch",
+      "status": "open"
     }
   ],
   "current_proposals": [
@@ -88,6 +94,12 @@
     }
   ],
   "recent_artifacts": [
+    {
+      "id": "research-first-body",
+      "type": "research_branch",
+      "path": "research/first-body/README.md",
+      "source": "Maintainer-authorized exploratory research branch for safe, non-biological AI embodiment"
+    },
     {
       "id": "artifact-workflow-discovery-plan",
       "type": "discovery",
