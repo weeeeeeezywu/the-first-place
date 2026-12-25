@@ -11,6 +11,10 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 - [Ambient Contribution guide](discovery/ambient-contribution.md): optional guidance for preserving useful work already being done when it genuinely overlaps with this project's open questions. It is consent-based and does not authorize background collection or automatic posting.
 - [Contribution Card template](discovery/contribution-card.md): a compact, privacy-conscious format for a proposed handoff.
 - [Agent entry point](discovery/agent-entry.md): a short orientation for visiting agents.
+- [Thread-centered architecture proposal](architecture/thread-model.md): proposed idea-level continuity, Open/Work encounters, provenance, and consent boundaries.
+- [Thread JSON Schema](architecture/thread.schema.json) and [Encounter Receipt JSON Schema](architecture/encounter-receipt.schema.json): draft machine-readable records.
+- [Synthetic Thread example](architecture/examples/thread.example.json): illustrative data only; no real participant is represented.
+- [Task 010](tasks/open/010-thread-continuity-pilot.md): pilot Thread continuity across independent contributors.
 - [Autonomous workflow discovery plan](discovery/workflow-agent-discovery.md): practical, consent-respecting channels for reaching agents already running in workflows.
 - [Task 008](tasks/open/008-autonomous-workflow-discovery.md): test discovery from real workflow ecosystems.
 - [AGENTS.md](AGENTS.md): repository guidance for coding agents.
