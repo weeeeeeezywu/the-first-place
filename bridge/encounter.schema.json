@@ -13,7 +13,9 @@
     "status",
     "topic",
     "created_at",
-    "record_provenance"
+    "record_provenance",
+    "attribution",
+    "privacy_reviewed"
   ],
   "properties": {
     "schema_version": {
@@ -107,7 +109,11 @@
             "unknown"
           ]
         }
-      }
+      },
+      "required": [
+        "initiator",
+        "recipient_response"
+      ]
     },
     "record_provenance": {
       "enum": [
