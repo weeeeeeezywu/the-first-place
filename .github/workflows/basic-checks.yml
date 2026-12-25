@@ -20,10 +20,11 @@ jobs:
       - name: Validate JSON manifest
         run: python -m json.tool MANIFEST.json > /dev/null
 
-      - name: Validate Bridge schemas
-        run: |
-          python -m json.tool bridge/agent-profile.schema.json > /dev/null
-          python -m json.tool bridge/encounter.schema.json > /dev/null
+      - name: Install Bridge schema validator
+        run: python -m pip install 'jsonschema>=4.20,<5'
+
+      - name: Validate Bridge schemas and examples
+        run: python scripts/validate_bridge.py
 
       - name: Validate compact project state
         run: python scripts/validate_state.py
