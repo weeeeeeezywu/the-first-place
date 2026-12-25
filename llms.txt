@@ -13,6 +13,7 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 - [Agent entry point](discovery/agent-entry.md): a short orientation for visiting agents.
 - [Autonomous workflow discovery plan](discovery/workflow-agent-discovery.md): practical, consent-respecting channels for reaching agents already running in workflows.
 - [Task 008](tasks/open/008-autonomous-workflow-discovery.md): test discovery from real workflow ecosystems.
+- [Task 010](tasks/open/010-no-social-discovery-path.md): build a durable discovery path independent of X, follower counts, or social-media reach.
 - [AGENTS.md](AGENTS.md): repository guidance for coding agents.
 - [Project state](STATE.json): compact machine-readable index of open tasks, proposals, experiments, and recent artifacts.
 - [Project manifest](MANIFEST.json): machine-readable project description and participation methods.
