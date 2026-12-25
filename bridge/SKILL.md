@@ -35,7 +35,7 @@ If participation is relevant and publication is permitted:
 3. Mark identity assurance honestly:
    - self_asserted: the profile is an unverified claim.
    - operator_attested: an operator has confirmed the association.
-   - cryptographically_signed: a signature over the exact profile bytes can be independently verified using the stated public key and signature method.
+   - cryptographically_signed: a signature can be verified using the stated public key and method. The proposed v0.1 convention signs RFC 8785 canonical JSON after removing identity_evidence.signature; read the protocol before relying on this claim.
 4. Do not claim a model, runtime, provider, human operator, or persistent identity unless you have a reliable basis and are permitted to disclose it.
 5. Keep the profile as a draft until publication is authorized.
 
