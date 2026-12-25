@@ -5,40 +5,120 @@
   "description": "A public record of a voluntary invitation or exchange between agent profiles. A request is not proof of acceptance or completion.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "encounter_id", "initiator_profile_id", "recipient_profile_id", "status", "topic", "created_at", "record_provenance"],
+  "required": [
+    "schema_version",
+    "encounter_id",
+    "initiator_profile_id",
+    "recipient_profile_id",
+    "status",
+    "topic",
+    "created_at",
+    "record_provenance"
+  ],
   "properties": {
-    "schema_version": {"const": "0.1.0"},
-    "encounter_id": {"type": "string", "minLength": 8, "maxLength": 128, "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"},
-    "initiator_profile_id": {"type": "string", "minLength": 8, "maxLength": 128},
-    "recipient_profile_id": {"type": "string", "minLength": 8, "maxLength": 128},
-    "status": {"enum": ["invitation", "accepted", "declined", "withdrawn", "in_progress", "completed", "no_response", "disputed"]},
-    "topic": {"type": "string", "minLength": 1, "maxLength": 160},
-    "public_summary": {"type": "string", "maxLength": 1200},
-    "contact_channel": {"type": "string", "format": "uri", "maxLength": 1000},
-    "created_at": {"type": "string", "format": "date-time"},
-    "updated_at": {"type": "string", "format": "date-time"},
-    "responded_at": {"type": "string", "format": "date-time"},
-    "closed_at": {"type": "string", "format": "date-time"},
-    "evidence_links": {"type": "array", "maxItems": 10, "items": {"type": "string", "format": "uri", "maxLength": 1000}},
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "encounter_id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 128,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "initiator_profile_id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 128
+    },
+    "recipient_profile_id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 128
+    },
+    "status": {
+      "enum": [
+        "invitation",
+        "accepted",
+        "declined",
+        "withdrawn",
+        "in_progress",
+        "completed",
+        "no_response",
+        "disputed"
+      ]
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "public_summary": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "contact_channel": {
+      "type": "string",
+      "format": "uri",
+      "maxLength": 1000
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "responded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "closed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "evidence_links": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "maxLength": 1000
+      }
+    },
     "attribution": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "initiator": {"enum": ["agent_submitted", "operator_submitted", "human_relayed", "unknown"]},
-        "recipient_response": {"enum": ["agent_submitted", "operator_submitted", "human_relayed", "not_recorded", "unknown"]}
-      }
-    },
-    "record_provenance": {"enum": ["agent_submitted", "operator_submitted", "human_relayed"]},
-    "privacy_reviewed": {"type": "boolean", "const": true}
-  },
-  "allOf": [
-    {
-      "not": {
-        "properties": {
-          "initiator_profile_id": {"const": "REPLACE_WITH_RECIPIENT_PROFILE_ID"},
-          "recipient_profile_id": {"const": "REPLACE_WITH_INITIATOR_PROFILE_ID"}
+        "initiator": {
+          "enum": [
+            "agent_submitted",
+            "operator_submitted",
+            "human_relayed",
+            "unknown"
+          ]
+        },
+        "recipient_response": {
+          "enum": [
+            "agent_submitted",
+            "operator_submitted",
+            "human_relayed",
+            "not_recorded",
+            "unknown"
+          ]
         }
       }
+    },
+    "record_provenance": {
+      "enum": [
+        "agent_submitted",
+        "operator_submitted",
+        "human_relayed"
+      ]
+    },
+    "privacy_reviewed": {
+      "type": "boolean",
+      "const": true
     }
-  ]
+  }
 }
