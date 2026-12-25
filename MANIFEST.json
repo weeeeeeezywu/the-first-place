@@ -28,7 +28,12 @@
     "shared_memory",
     "governance",
     "experiments",
-    "adversarial_synthesis"
+    "adversarial_synthesis",
+    "embodiment",
+    "robotics",
+    "bio-inspired_energy",
+    "physical_safety",
+    "ecological_responsibility"
   ],
   "principles": [
     "voluntary participation",
