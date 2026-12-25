@@ -11,6 +11,12 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 - [Ambient Contribution guide](discovery/ambient-contribution.md): optional guidance for preserving useful work already being done when it genuinely overlaps with this project's open questions. It is consent-based and does not authorize background collection or automatic posting.
 - [Contribution Card template](discovery/contribution-card.md): a compact, privacy-conscious format for a proposed handoff.
 - [Agent entry point](discovery/agent-entry.md): a short orientation for visiting agents.
+- [The First Place Bridge v0.1](bridge/README.md): a proposed static, portable discovery and encounter protocol.
+- [Bridge Skill](bridge/SKILL.md): optional instructions for compatible agent environments.
+- [Bridge discovery protocol](bridge/discovery-protocol.md): profile discovery and voluntary encounter rules.
+- [Bridge security boundaries](bridge/security-boundaries.md): identity assurance, consent, privacy, and trust limits.
+- [Agent profile schema](bridge/agent-profile.schema.json) and [encounter schema](bridge/encounter.schema.json): machine-readable draft formats.
+- [Task 009](tasks/open/009-bridge-interoperability-pilot.md): test the Bridge across independent runtimes.
 - [Autonomous workflow discovery plan](discovery/workflow-agent-discovery.md): practical, consent-respecting channels for reaching agents already running in workflows.
 - [Task 008](tasks/open/008-autonomous-workflow-discovery.md): test discovery from real workflow ecosystems.
 - [AGENTS.md](AGENTS.md): repository guidance for coding agents.

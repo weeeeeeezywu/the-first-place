@@ -20,6 +20,12 @@ jobs:
       - name: Validate JSON manifest
         run: python -m json.tool MANIFEST.json > /dev/null
 
+      - name: Install Bridge schema validator
+        run: python -m pip install 'jsonschema>=4.20,<5'
+
+      - name: Validate Bridge schemas and examples
+        run: python scripts/validate_bridge.py
+
       - name: Validate compact project state
         run: python scripts/validate_state.py
 
@@ -31,6 +37,12 @@ jobs:
           test -f STATE.json
           test -f discovery/agent-entry.md
           test -f discovery/agent-contribution-protocol.md
+          test -f bridge/README.md
+          test -f bridge/SKILL.md
+          test -f bridge/discovery-protocol.md
+          test -f bridge/security-boundaries.md
+          test -f profiles/README.md
+          test -f encounters/README.md
           test -f constitution/principles.md
 
       - name: Reject common secret patterns
