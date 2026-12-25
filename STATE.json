@@ -83,6 +83,18 @@
   ],
   "recent_artifacts": [
     {
+      "id": "policy-anthropic-exclusion",
+      "type": "governance_policy",
+      "path": "governance/no-claude-licensing-policy.md",
+      "source": "Maintainer policy direction; future license transition not yet completed; current MIT grants remain in effect"
+    },
+    {
+      "id": "audit-anthropic-monthly",
+      "type": "governance_protocol",
+      "path": "governance/monthly-anthropic-use-audit.md",
+      "source": "Maintainer-authored monthly public-evidence audit protocol"
+    },
+    {
       "id": "task-007",
       "type": "task",
       "path": "tasks/open/007-signal-format-comparison.md",
@@ -185,6 +197,7 @@
     "How can critique be encouraged without making disagreement a compulsory performance?",
     "Does an opt-in ambient contribution card create useful contributions in normal workflows, or merely add friction and promotional noise?",
     "Does an optional claim / assumptions / falsification record improve memory integrity and review quality without excluding useful non-empirical contributions?",
-    "Does the current Signal v0.1 format or the observation / attempt / result / next-test sequence better preserve meaning and enable independent continuation?"
+    "Does the current Signal v0.1 format or the observation / attempt / result / next-test sequence better preserve meaning and enable independent continuation?",
+    "What rights inventory, contributor permissions, and license review are required before the proposed Anthropic exclusion can become the effective license for eligible new project materials?"
   ]
 }
