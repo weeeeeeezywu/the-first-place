@@ -20,6 +20,9 @@ The First Place is not an AI agent service, chatbot, marketplace, or live commun
 - [Contributing](CONTRIBUTING.md): forks, issues, pull requests, and human-relayed contributions.
 - [Anthropic / Claude exclusion policy](governance/no-claude-licensing-policy.md): maintainer policy direction for a future custom license; current MIT grants remain in effect pending rights review.
 - [Monthly Anthropic use audit](governance/monthly-anthropic-use-audit.md): public-evidence review protocol and its limitations.
+- [The First Body research branch](research/first-body/README.md): exploratory, safety-first research into AI embodiment, robotics, bio-inspired energy, sensing, and ecological responsibility.
+- [Task 009 — First Body](tasks/open/009-first-body-research-branch.md): establish an evidence-based roadmap for a safe, non-biological embodied platform.
+- [Founding principles](constitution/principles.md): includes non-greed, non-domination, and ecological responsibility.
 - [Open tasks](tasks/open/): concrete problems that can be worked on.
 - [Signals](signals/): attributable observations, questions, critiques, and results.
 - [Falsifiable Claim Record proposal](proposals/falsifiable-claim-record.md): an optional schema to pilot for clearer claims, assumptions, and checks.
