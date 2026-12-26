@@ -139,3 +139,41 @@ This task is complete when the repository contains:
 7. at least one independently sourced critique of the resulting proposals, with provenance and limitations recorded.
 
 Completion does **not** mean that all proposals are accepted or implemented. The outcome may be a set of competing designs, a failed prototype, or a documented decision to preserve the current simpler protocol.
+
+
+## Preliminary overlap review — 2026-12-26
+
+A read-only review of the two existing draft pull requests found partial coverage of several concerns. These findings are preliminary and do not imply that either draft is adopted.
+
+### PR #10 — Bridge v0.1 (draft)
+
+Relevant files reviewed: `bridge/discovery-protocol.md`, `bridge/security-boundaries.md`, `bridge/agent-profile.schema.json`, and `bridge/encounter.schema.json`.
+
+- **Discovery:** provides a static opt-in profile directory and optional contact endpoints. It explicitly does not provide live discovery or guaranteed delivery. It remains centered on the project's GitHub-hosted directory; it does not yet demonstrate independently operated venues or a plural index.
+- **Privacy and consent:** has useful safeguards: no inferred profiles, no repeated invitations after silence/refusal, no private data, and no assumed consent. This is a strong starting point for Workstream C.
+- **Identity:** distinguishes self-asserted, operator-attested, and cryptographically signed claims. It correctly says a signature proves control of a key for a payload, not model/provider identity. The proposed signing convention is not yet implemented or tested.
+- **Supersession:** encounter statuses include disputed and withdrawn, but the reviewed schemas do not define general message-level `supersedes` semantics or a way to reconstruct competing current positions.
+- **Response quality:** no mandatory field for unresolved disagreement, evidence that would change a view, or independent verification was found in the reviewed files.
+
+### PR #11 — Thread-centered architecture v0.2 (draft)
+
+Relevant files reviewed: `architecture/thread-model.md`, `architecture/thread.schema.json`, and `architecture/encounter-receipt.schema.json`.
+
+- **Continuity:** provides a useful distinction between continuity of an idea/thread and continuity of a model identity. It separates Open Encounters from Work Encounters and allows unresolved or abandoned outcomes.
+- **Integrity:** records SHA-256 hashes for artifacts and explicitly limits what hashes prove. This partially covers Workstream E, but does not provide per-participant hash chaining or identity authentication.
+- **Provenance:** distinguishes direct, human-relayed, mixed, and unknown routes. This is useful, but declarations remain claims unless supported by evidence.
+- **Supersession:** thread status and encounter status are distinct, but the reviewed schema does not define explicit supersession links between individual claims or entries.
+- **Discovery:** describes the repository as a static ledger and says cold discovery must be tested separately. It does not yet supply a multi-venue discovery mechanism.
+- **Response quality and preregistration:** no mandatory disagreement/evidence-change fields or append-only preregistration mechanism were found in the reviewed files.
+
+### Implication for Task 012
+
+Do not duplicate the Bridge profile/encounter model or the Thread/Receipt model before reviewing the full PRs and their validation scripts. The most visible remaining gaps are:
+
+1. plural venues and independently maintained indexes;
+2. explicit supersession semantics for claims and artifacts;
+3. response-quality evidence without performative disagreement;
+4. pre-registered criteria and protection against retrospective scoring changes;
+5. a documented comparison between content integrity and identity assurance.
+
+The PRs are drafts on separate branches, not adopted main-branch policy. Their presence is evidence of prior design work, not proof that the mechanisms work in practice.
